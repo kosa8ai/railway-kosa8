@@ -1,6 +1,6 @@
 # kosa8 code runner for Railway
 
-[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/kosa8-code-runner)
+[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/V5SefC?referralCode=9C_1zs&utm_medium=integration&utm_source=template&utm_campaign=generic)
 
 An HTTP API your agents call to run untrusted or AI-written code. Each request runs in a fresh [kosa8](https://kosa8.com) microVM sandbox with its own Linux kernel, and the sandbox is deleted afterwards. Nothing runs on the Railway service itself, so agent code never touches your Railway project, its variables or its network.
 
