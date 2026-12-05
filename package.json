@@ -1,0 +1,10 @@
+{
+  "name": "kosa8-code-runner",
+  "version": "1.0.0",
+  "description": "Run untrusted or AI-written code in sealed kosa8 microVM sandboxes, from a Railway service",
+  "type": "module",
+  "main": "server.mjs",
+  "scripts": { "start": "node server.mjs" },
+  "engines": { "node": ">=20" },
+  "license": "MIT"
+}
