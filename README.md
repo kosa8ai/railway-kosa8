@@ -6,7 +6,7 @@ An HTTP API your agents call to run untrusted or AI-written code. Each request r
 
 ## Deploy
 
-1. Get a kosa8 API key at [app.kosa8.com](https://app.kosa8.com) (API keys). Starter is free, no card.
+1. Get a kosa8 API key at [app.kosa8.com](https://app.kosa8.com) (API keys). kosa8 Cloud needs a paid plan: pick one at [kosa8.com/pricing](https://kosa8.com/pricing/).
 2. Click **Deploy on Railway** and paste it as `KOSA8_API_KEY`. `RUNNER_TOKEN` is generated for you.
 3. Open the service URL to try it, or call it:
 
